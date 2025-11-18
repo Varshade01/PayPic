@@ -2,6 +2,8 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+    id("com.google.devtools.ksp")
+    id("com.google.dagger.hilt.android")
 }
 
 android {
@@ -42,6 +44,36 @@ android {
 }
 
 dependencies {
+    //Firebase Auth
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.auth)
+
+    //Firebase db
+    implementation(libs.firebase.database)
+
+    //local db Room
+    implementation(libs.androidx.room.runtime)
+    implementation(libs.androidx.room.ktx)
+    // ksp
+    ksp(libs.androidx.room.compiler)
+
+    //data store
+    implementation("androidx.datastore:datastore-preferences:1.1.7")
+
+    //Coroutines
+    implementation(libs.kotlinx.coroutines.android)
+
+    //Retrofit
+    implementation(libs.retrofit)
+
+    //di
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.android.compiler)
+
+    //Moshi serialization
+    implementation(libs.moshi.json)
+
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
