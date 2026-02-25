@@ -1,5 +1,6 @@
 [versions]
 agp = "8.13.1"
+datastorePreferences = "1.1.7"
 firebaseBom = "34.6.0"
 hiltAndroidCompiler = "2.57.2"
 kotlin = "2.0.21"
@@ -11,12 +12,18 @@ kotlinxCoroutinesAndroid = "1.10.2"
 lifecycleRuntimeKtx = "2.6.1"
 activityCompose = "1.8.0"
 composeBom = "2024.09.00"
+material3 = "1.4.0"
+material3AdaptiveNavigationSuite = "1.5.0-alpha14"
 retrofit = "3.0.0"
 roomRuntime = "2.8.3"
 moshi = "1.15.2"
 
 [libraries]
+androidx-compose-material3-adaptive-navigation-suite = { module = "androidx.compose.material3:material3-adaptive-navigation-suite", version.ref = "material3AdaptiveNavigationSuite" }
+androidx-compose-material3-window-size-class1 = { module = "androidx.compose.material3:material3-window-size-class", version.ref = "material3" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastorePreferences" }
+androidx-material3 = { module = "androidx.compose.material3:material3", version.ref = "material3" }
 androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "roomRuntime" }
 androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "roomRuntime" }
 androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "roomRuntime" }

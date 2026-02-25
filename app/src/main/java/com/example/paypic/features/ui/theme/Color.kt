@@ -1,4 +1,4 @@
-package com.example.paypic.ui.theme
+package com.example.paypic.features.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

@@ -44,6 +44,7 @@ android {
 }
 
 dependencies {
+
     //Firebase Auth
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.auth)
@@ -54,11 +55,12 @@ dependencies {
     //local db Room
     implementation(libs.androidx.room.runtime)
     implementation(libs.androidx.room.ktx)
+
     // ksp
     ksp(libs.androidx.room.compiler)
 
     //data store
-    implementation("androidx.datastore:datastore-preferences:1.1.7")
+    implementation(libs.androidx.datastore.preferences)
 
     //Coroutines
     implementation(libs.kotlinx.coroutines.android)
@@ -73,7 +75,12 @@ dependencies {
     //Moshi serialization
     implementation(libs.moshi.json)
 
+    //Matherial 3
+    implementation(libs.androidx.material3)
+    implementation(libs.androidx.compose.material3.window.size.class1)
+    implementation(libs.androidx.compose.material3.adaptive.navigation.suite)
 
+    //others
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
